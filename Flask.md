@@ -4,3 +4,7 @@
 On command line:
 `ps aux | grep flask `
 ---> To see what’s being run and kill the number if necessary
+
+# Web Forms
+-Templates represent information to users
+-Web forms allow user to provide information to the application
