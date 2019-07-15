@@ -9,13 +9,16 @@ On command line:
 Templates represent information to users, Web forms allow user to provide information to the application.
 
 Install `Flask-WTF extension` (pip install flask-wtf). To use this extention, the flask application instance  needs to be configured with a secret key. This key is used for a number of things related to security. This excention will protect web forms from a common attack. 
-* Configuration variables in a flask applciation can be defined in app.config using a dictionary syntax
 
-`from flask import Flask `
-`app = Flask(__name__)`
+**__init__.py**
 
-`app.config["SECRET_KEY"] = "you-will-never-guess"`
+from flask import Flask 
+from config import Config 
+--->Import config, which is an attribute of Flask object. It is a dictionary subclass that can be modified. Put config settings in a separate file.
 
-`from forms import routes`
+app = Flask(__name__)
+app.config.from_object(Config)
+--->Tell Flask to read and apply configuration. 
+--->Config syntax (access via dictionary syntax with dot notion): package_name.config_file_name.from_object(Config_class_that_I_wrote)
 
-Put app.config in its own module, outside of the application package.
+from app import routes
