@@ -76,7 +76,7 @@ The next set of properties are about the individual flex-items, or the li’s in
 ### 8. .flex2{ border: 2px dotted blue; order: ***; }
 *** can be an integer.
 
-Use `order` to change the order of an item(s). By default, each item has an order:1. BUT I've set different classes for each <li> in my html. By calling a specific class and setting the order to a different number, I change the order.
+Use `order` to change the order of an item(s), so an item appears in EXACTLY the order you want. By default, each item has an order:1. BUT I've set different classes for each <li> in my html. By calling a specific class and setting the order to a different number, I change the order.
 
 Ex in html:
 `<li class="flex2">2 Illum facere saepe nam praesentium.</li>`
@@ -101,11 +101,15 @@ The border styling is to help us differentiate between the li’s with the .flex
 * Do NOT use `width: ` with flexbox! Use `flex-basis` instead.
 * flex-basis determines the approximate width of the items. Use % 
 `flex-basis: 25%`
+THINK: flex-basis forms the base or WIDTH
 
 * flex-grow and flex-shrink determine how fast an item grows or shrinks
 `flex: 2 1 25%` says grow this item 2x as fast and to 25%
 
-* `flex `is shorthand for: flex-basis | flex-growth | flex-shrink
+* `flex `is shorthand for: flex-growth | flex-shrink | flex-basis 
+`flex: 2 1 25%` think: grow | shrink | flex-basis
+
+* flex default is flex: 0 1 auto
 
 **flex-basis vs width**
 flex-basis is analogous to width, but not quite the same thing. Width is an _absolute measurement_ — an element is that wide, all the time. We can measure width in relative units (say 25% instead of 250px), but in the end, the measurement itself never changes. For flex-basis, we try to achieve a given width with the space available. It could be smaller than this width, or it could be wider, depending on the extra space and how that’s supposed to be distributed. Distribution of extra space is controlled by flex-grow and flex-shrink (below).
