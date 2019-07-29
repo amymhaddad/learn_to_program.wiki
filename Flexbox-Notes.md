@@ -34,7 +34,7 @@ Example: row wrap, row-reverse wrap, column nowrap, column-reverse wrap-reverse,
 Just because the row/column is reversed does not mean the wrap has to be reversed
 
 ### 5. ul { display: flex; flex-flow: row wrap; justify-content: ***; }
-### justify-content
+### justify-content - _How items are organized HORIZONTALLY_
 justify-content determines how the individual items(ie, boxes) are distributed. Think: the whitespace between boxes.
 
 Attributes for justify-content:
@@ -51,10 +51,21 @@ Justify content determines the distribution of the flex-items within the flex-co
 If flex-direction is row, then horizontal is the main axis. When flex-direction is column, then column is the main axis.
 
 ### 6. ul { display: flex; flex-flow: row wrap; justify-content: center;  height: 400px;}
+NOTE: `height` attribute expands (or reduces) the height of the box (ie, the li)
+
 This artificially gives our row some height. In the next step, we’ll try some cross axis alignment. Since we’re working with a row, the cross axis is the vertical axis.
 
 ### 7. ul { display: flex; flex-flow: row wrap; justify-content: center;  height: 400px; align-items: ***}
-*** can equal flex-start, flex-end, center, baseline, stretch
+### align-items - _how items are organized VERTICALLY_
+
+Attributes for align-items:
+* flex-start
+* flex-end
+* center
+* baseline
+* stretch
+
+
 This aligns our items on the cross axis. Since we’re working with a row currently, this is aligning elements in vertical space. 
 
 
