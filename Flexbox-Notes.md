@@ -9,10 +9,13 @@ This gets everything on a single line. By default, the direction is in a row and
 
 ### 2. ul {display: flex; flex-direction: ***; }
 *** can equal row, row-reverse, column, column-reverse
-This takes the elements and places them in a single row or a single column. Ordering is either in source order or the reverse of the source order. Flex-direction defines our main axis.
+flex-direction orders the individual items.
+
+It takes the elements and places them in a single row or a single column. Ordering is either in source order or the reverse of the source order. Flex-direction defines our main axis.
 
 ### 3. ul { display: flex; flex-direction: as before, flex-wrap: ***;}
 *** can equal wrap, wrap-reverse, or nowrap
+
 flex-direction orders the individual items.
 flex-wrap orders the rows/columns created
 
