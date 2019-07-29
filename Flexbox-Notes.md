@@ -25,16 +25,26 @@ Default: flex-direction = row and flex-wrap = no-wrap
 flex-flow is shorthand for flex-direction and flex-wrap
 (remember, the default is: row, no-wrap)
 
-Instead of: flex-direction: row; flex-wrap: wrap;
-Write: flex-flow: row nowrap
+Instead of: `flex-direction: row; flex-wrap: wrap;`
 
+Write: `flex-flow: row nowrap`
 
 It takes two arguments, just like the individual properties.
 Example: row wrap, row-reverse wrap, column nowrap, column-reverse wrap-reverse, etc
 Just because the row/column is reversed does not mean the wrap has to be reversed
 
 ### 5. ul { display: flex; flex-flow: row wrap; justify-content: ***; }
-*** can equal flex-start, flex-end, center, space-between, space-around
+### justify-content
+justify-content determines how the individual items(ie, boxes) are distributed. Think: the whitespace between boxes.
+
+Attributes for justify-content:
+* flex-start - (default) Everything is pushed to the left-side
+* flex-end - Everything pushed to the END (ie, right-side)
+* center 
+* space-between
+* space-around
+
+
 Justify content determines the distribution of the flex-items within the flex-container on the main axis — in other words, how should space be allocated relative to the width of each item?
 If flex-direction is row, then horizontal is the main axis. When flex-direction is column, then column is the main axis.
 
