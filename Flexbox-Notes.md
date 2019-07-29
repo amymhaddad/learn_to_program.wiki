@@ -23,6 +23,12 @@ Default: flex-direction = row and flex-wrap = no-wrap
 
 ### 4. ul { display: flex; flex-flow: ***;}
 flex-flow is shorthand for flex-direction and flex-wrap
+(remember, the default is: row, no-wrap)
+
+Instead of: flex-direction: row; flex-wrap: wrap;
+Write: flex-flow: row nowrap
+
+
 It takes two arguments, just like the individual properties.
 Example: row wrap, row-reverse wrap, column nowrap, column-reverse wrap-reverse, etc
 Just because the row/column is reversed does not mean the wrap has to be reversed
