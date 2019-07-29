@@ -1,6 +1,6 @@
 # Flexbox Properties
 
-Parent (Flex Container)
+## Parent (Flex Container)
 	display: flex | inline-flex;
 
 	flex-direction: row | row-reverse | column | column-reverse;
@@ -16,7 +16,7 @@ Parent (Flex Container)
 	align-content (cross axis - adjust to largest item): flex-start | flex-end | center | stretch | space-between | space-around;
 
 
-# Children (Flex Items)
+## # Children (Flex Items)
 	order: <integer>;
 
 	flex-grow: <number>; 
