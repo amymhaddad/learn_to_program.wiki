@@ -99,15 +99,15 @@ The border styling is to help us differentiate between the li’s with the .flex
 ### 9. .flex2{ border: 2px dotted blue; flex-basis: ***; }
 
 * Do NOT use `width: ` with flexbox! Use `flex-basis` instead.
-* flex-basis determines the approximate width of the items. Use % 
-`flex-basis: 25%`
+* flex-basis determines the approximate width of the items. Use % `flex-basis: 25%`
 THINK: flex-basis forms the base or WIDTH
 
 * flex-grow and flex-shrink determine how fast an item grows or shrinks
 `flex: 2 1 25%` says grow this item 2x as fast and to 25%
 
 * `flex `is shorthand for: flex-growth | flex-shrink | flex-basis 
-`flex: 2 1 25%` think: grow | shrink | flex-basis
+
+*`flex: 2 1 25%` think: grow | shrink | flex-basis
 
 * flex default is flex: 0 1 auto
 
