@@ -70,13 +70,30 @@ NOTE: Put align-items on the parent but it applies to the children. That is, how
 
 This aligns our items on the cross axis. Since we’re working with a row currently, this is aligning elements in vertical space. 
 
-
-
 The next set of properties are about the individual flex-items, or the li’s in this example.
 
 ### 8. .flex2{ border: 2px dotted blue; order: ***; }
 *** can be an integer.
-1 will move the .flex2 boxes to the end of the list, while -1 will move them to the start of the list. 0 is neutral. The border styling is to help us differentiate between the li’s with the .flex2 class and those that don’t have it.
+
+Use `order` to change the order of an item(s). By default, each item has an order:1. BUT I've set different classes for each <li> in my html. By calling a specific class and setting the order to a different number, I change the order.
+
+Ex in html:
+`<li class="flex2">2 Illum facere saepe nam praesentium.</li>`
+
+Ex in css:
+``.flex2 { 
+	border: 2px dashed blue; 
+	**order: 2**
+}``
+
+This takes the item in html assigned to the flex2 class and moves it to the end of the list.
+
+
+* 1 will move the .flex2 boxes to the end of the list
+* -1 will move them to the start of the list. 
+* 0 is neutral. 
+
+The border styling is to help us differentiate between the li’s with the .flex2 class and those that don’t have it.
 
 ### 9. .flex2{ border: 2px dotted blue; flex-basis: ***; }
 flex-basis is analogous to width, but not quite the same thing. Width is an absolute measurement — an element is that wide, all the time. We can measure width in relative units (say 25% instead of 250px), but in the end, the measurement itself never changes. For flex-basis, we try to achieve a given width with the space available. It could be smaller than this width, or it could be wider, depending on the extra space and how that’s supposed to be distributed. Distribution of extra space is controlled by flex-grow and flex-shrink (below).
