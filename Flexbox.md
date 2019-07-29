@@ -1,6 +1,7 @@
 # Flexbox Properties
 
 ## Parent (Flex Container)
+NOTE: Parent distributes children (ie, items) in space (ie, what order (reverse or not) AND the space between the items.
 	display: flex | inline-flex;
 
 	flex-direction: row | row-reverse | column | column-reverse;
@@ -17,6 +18,7 @@
 
 
 ## Children (Flex Items)
+NOTE: Children: ordering and how wide the children (ie, items) are AND how they'll change their size over dimensions.
 	order: <integer>;
 
 	flex-grow: <number>; 
