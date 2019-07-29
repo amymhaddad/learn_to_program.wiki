@@ -82,15 +82,15 @@ Ex in html:
 `<li class="flex2">2 Illum facere saepe nam praesentium.</li>`
 
 Ex in css:
-``.flex2 { 
+.flex2 { 
 	border: 2px dashed blue; 
 	**order: 2**
-}``
+}
 
 This takes the item in html assigned to the flex2 class and moves it to the end of the list.
 
 
-* 1 will move the .flex2 boxes to the end of the list
+* 2 will move the .flex2 boxes to the end of the list
 * -1 will move them to the start of the list. 
 * 0 is neutral. 
 
