@@ -126,3 +126,9 @@ Flex-shrink controls what happens to extra space as elements shrink.  By assigni
 G = flex-grow
 S = flex-shrink
 B = flex-basis
+
+# Flexbox notes:
+When the flex direction is a column, **justify-content** changes to the **vertical** and align-items to the horizontal.
+
+ex:
+pond {display: flex; flex-direction: column; justify-content: flex-end;}
