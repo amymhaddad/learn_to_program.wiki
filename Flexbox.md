@@ -28,3 +28,13 @@
 	flex: shorthand for grow, shrink, and basis (default:  0 1 auto)
 	
 	align-self: overrides alignment set on parent
+
+# Properties:
+ul { 
+display: flex; 
+flex-direction: row;
+
+flex-direction can be: row, row-reverse, column, column-reverse
+
+
+}
