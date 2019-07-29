@@ -40,9 +40,9 @@ justify-content determines how the individual items(ie, boxes) are distributed. 
 Attributes for justify-content:
 * flex-start - (default) Everything is pushed to the left-side
 * flex-end - Everything pushed to the END (ie, right-side)
-* center 
-* space-between
-* space-around
+* center - Center the boxes
+* space-between - Push boxes to the ends (right and left); take the remaining space and divide it evenly between the boxes. This means: the boxes are pushed to the very ends on each side AND the space between the boxes is the same.
+* space-around - Some space on each end and space between each box.
 
 
 Justify content determines the distribution of the flex-items within the flex-container on the main axis — in other words, how should space be allocated relative to the width of each item?
