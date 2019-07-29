@@ -16,7 +16,7 @@
 	align-content (cross axis - adjust to largest item): flex-start | flex-end | center | stretch | space-between | space-around;
 
 
-## # Children (Flex Items)
+## Children (Flex Items)
 	order: <integer>;
 
 	flex-grow: <number>; 
