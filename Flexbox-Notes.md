@@ -19,6 +19,8 @@ It takes the elements and places them in a single row or a single column. Orderi
 flex-direction orders the individual items.
 flex-wrap orders the rows/columns created
 
+Default: flex-direction = row and flex-wrap = no-wrap
+
 ### 4. ul { display: flex; flex-flow: ***;}
 flex-flow is shorthand for flex-direction and flex-wrap
 It takes two arguments, just like the individual properties.
