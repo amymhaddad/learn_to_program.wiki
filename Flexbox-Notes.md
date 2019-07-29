@@ -43,9 +43,11 @@ Attributes for justify-content:
 * center - Center the boxes
 * space-between - Push boxes to the ends (right and left); take the remaining space and divide it evenly between the boxes. This means: the boxes are pushed to the very ends on each side AND the space between the boxes is the same.
 * space-around - Some space on each end and space between each box.
+Think: space-around: there's space AROUND the boxes.
+* space-evenly - same space between each box AND the same space on each side.
 
 
-Justify content determines the distribution of the flex-items within the flex-container on the main axis — in other words, how should space be allocated relative to the width of each item?
+Justify content determines the distribution of the flex-items within the flex-container on the main axis — in other words, **how should space be allocated relative to the width of each item?**
 If flex-direction is row, then horizontal is the main axis. When flex-direction is column, then column is the main axis.
 
 ### 6. ul { display: flex; flex-flow: row wrap; justify-content: center;  height: 400px;}
