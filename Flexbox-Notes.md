@@ -37,7 +37,7 @@ Just because the row/column is reversed does not mean the wrap has to be reverse
 ### justify-content - _How items are organized HORIZONTALLY_
 justify-content determines how the individual items(ie, boxes) are distributed. Think: the whitespace between boxes.
 
-Attributes for justify-content:
+**Attributes for justify-content:**
 * flex-start - (default) Everything is pushed to the left-side
 * flex-end - Everything pushed to the END (ie, right-side)
 * center - Center the boxes
@@ -46,6 +46,7 @@ Attributes for justify-content:
 Think: space-around: there's space AROUND the boxes.
 * space-evenly - same space between each box AND the same space on each side.
 
+NOTE: justify-content is put on parent but applies to the children. That is, how the children (ie, items) are displayed horizontally.
 
 Justify content determines the distribution of the flex-items within the flex-container on the main axis — in other words, **how should space be allocated relative to the width of each item?**
 If flex-direction is row, then horizontal is the main axis. When flex-direction is column, then column is the main axis.
@@ -58,13 +59,14 @@ This artificially gives our row some height. In the next step, we’ll try some 
 ### 7. ul { display: flex; flex-flow: row wrap; justify-content: center;  height: 400px; align-items: ***}
 ### align-items - _how items are organized VERTICALLY_
 
-Attributes for align-items:
-* flex-start
-* flex-end
-* center
-* baseline
-* stretch
+NOTE: Put align-items on the parent but it applies to the children. That is, how the children (ie, items) are displayed vertically.
 
+**Attributes for align-items:**
+* flex-start - Push items to the TOP of the parent container
+* flex-end - Push items to the BOTTOM of the parent container
+* center - Center items vertically
+* baseline
+* stretch - default - stretch to fit entire space
 
 This aligns our items on the cross axis. Since we’re working with a row currently, this is aligning elements in vertical space. 
 
