@@ -146,13 +146,7 @@ G = flex-grow
 S = flex-shrink
 B = flex-basis
 
-# Flexbox notes:
-When the flex direction is a column, **justify-content** changes to the **vertical** and align-items to the horizontal.
-
-ex:
-pond {display: flex; flex-direction: column; justify-content: flex-end;}
-
-###13. align-self
+## 13. align-self
 Apply align-self to invidual items (ie, children). 
 
 * It accepts the same values as align-items. 
@@ -161,4 +155,12 @@ Apply align-self to invidual items (ie, children).
 `pond {display: flex; **align-items: flex-start;**}`
 
 `.yellow {**align-self: flex-end;}**`
+
+
+# Flexbox notes:
+When the flex direction is a column, **justify-content** changes to the **vertical** and align-items to the horizontal.
+
+ex:
+pond {display: flex; flex-direction: column; justify-content: flex-end;}
+
 
