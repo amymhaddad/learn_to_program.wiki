@@ -79,7 +79,19 @@ vs align-items determines how the items as a whole are aligned within the contai
 
 * It has no effect when items are in a single line. 
 
-## Children Attributes
+The align-content property accepts 6 different values:
+
+* **flex-start**: lines packed to the start of the container
+* ** flex-end**: lines packed to the end of the container
+* **center**: lines packed to the center of the container
+* **space-between**: lines evenly distributed; the first line is at the start of the container while the last one is at the end
+* **space-around**: lines evenly distributed with equal space between them
+* **stretch (default)**: lines stretch to take up the remaining space
+
+
+
+
+### Children Attributes
 ### 8. .flex2{ border: 2px dotted blue; order: ***; }
 *** can be an integer.
 
