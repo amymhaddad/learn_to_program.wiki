@@ -136,5 +136,9 @@ pond {display: flex; flex-direction: column; justify-content: flex-end;}
 ###13. align-self
 Apply align-self to invidual items (ie, children). 
 
-* It accepts the same values as align-tems. 
+* It accepts the same values as align-items. 
 * It makes possible to override the align-items value for specific flex items.
+
+`pond {display: flex; **align-items: flex-start;**}`
+
+`.yellow {**align-self: flex-end;}**`
