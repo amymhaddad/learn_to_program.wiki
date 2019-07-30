@@ -72,7 +72,7 @@ This aligns our items on the cross axis. Since we’re working with a row curren
 
 The next set of properties are about the individual flex-items, or the li’s in this example.
 
-###align-content
+## align-content
 * Use it to set how multiple lines are spaced apart from each other. 
 * Determines spacing BETWEEN lines within the flex container when there's extra space on the cross-axis
 vs align-items determines how the items as a whole are aligned within the container
