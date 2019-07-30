@@ -132,3 +132,9 @@ When the flex direction is a column, **justify-content** changes to the **vertic
 
 ex:
 pond {display: flex; flex-direction: column; justify-content: flex-end;}
+
+###13. align-self
+Apply align-self to invidual items (ie, children). 
+
+* It accepts the same values as align-tems. 
+* It makes possible to override the align-items value for specific flex items.
